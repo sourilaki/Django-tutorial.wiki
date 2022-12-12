@@ -12,7 +12,7 @@ $ sudo apt install python3-virtualenv
 
 Create virtualenv
 >> virtualenv myenv
-$ virtualenv myenv]
+$ virtualenv myenv
 
 for activate 
 Windows >>cd path \myenv\Scripts>activate
