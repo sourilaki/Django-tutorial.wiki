@@ -1,0 +1,24 @@
+````Welcome to the Django-tutorial wiki!
+
+Before do anything, we must check pip on Windows or Linux
+
+***
+>> pip --version
+
+if not installed 
+Windows >>pip install virtualenv
+Linux $pip3 install virtualenv 
+$ sudo apt install python3-virtualenv
+
+Create virtualenv
+>> virtualenv myenv
+$ virtualenv myenv]
+
+for activate 
+Windows >>cd path \myenv\Scripts>activate
+Linux $ path source/myenv/bin/activate
+
+show packages installed in virtualenv that we have:
+Windows:>> pip freeze
+Linux: $ pip list
+
