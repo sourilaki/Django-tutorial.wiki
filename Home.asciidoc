@@ -1,0 +1,6 @@
+````Welcome to the Django-tutorial wiki!
+
+Before do anything, we must check pip on Windows or Linux
+
+***
+
